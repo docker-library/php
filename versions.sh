@@ -95,8 +95,8 @@ for version in "${versions[@]}"; do
 					(
 						"trixie",
 						"bookworm",
+						"alpine3.25",
 						"alpine3.24",
-						"alpine3.23",
 						empty
 					) as $suite
 					| (
