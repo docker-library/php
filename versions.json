@@ -13,12 +13,12 @@
       "bookworm/apache",
       "bookworm/fpm",
       "bookworm/zts",
+      "alpine3.25/cli",
+      "alpine3.25/fpm",
+      "alpine3.25/zts",
       "alpine3.24/cli",
       "alpine3.24/fpm",
-      "alpine3.24/zts",
-      "alpine3.23/cli",
-      "alpine3.23/fpm",
-      "alpine3.23/zts"
+      "alpine3.24/zts"
     ]
   },
   "8.2-rc": null,
@@ -36,12 +36,12 @@
       "bookworm/apache",
       "bookworm/fpm",
       "bookworm/zts",
+      "alpine3.25/cli",
+      "alpine3.25/fpm",
+      "alpine3.25/zts",
       "alpine3.24/cli",
       "alpine3.24/fpm",
-      "alpine3.24/zts",
-      "alpine3.23/cli",
-      "alpine3.23/fpm",
-      "alpine3.23/zts"
+      "alpine3.24/zts"
     ]
   },
   "8.3-rc": null,
@@ -59,12 +59,12 @@
       "bookworm/apache",
       "bookworm/fpm",
       "bookworm/zts",
+      "alpine3.25/cli",
+      "alpine3.25/fpm",
+      "alpine3.25/zts",
       "alpine3.24/cli",
       "alpine3.24/fpm",
-      "alpine3.24/zts",
-      "alpine3.23/cli",
-      "alpine3.23/fpm",
-      "alpine3.23/zts"
+      "alpine3.24/zts"
     ]
   },
   "8.4-rc": {
@@ -81,12 +81,12 @@
       "bookworm/apache",
       "bookworm/fpm",
       "bookworm/zts",
+      "alpine3.25/cli",
+      "alpine3.25/fpm",
+      "alpine3.25/zts",
       "alpine3.24/cli",
       "alpine3.24/fpm",
-      "alpine3.24/zts",
-      "alpine3.23/cli",
-      "alpine3.23/fpm",
-      "alpine3.23/zts"
+      "alpine3.24/zts"
     ]
   },
   "8.5": {
@@ -103,12 +103,12 @@
       "bookworm/apache",
       "bookworm/fpm",
       "bookworm/zts",
+      "alpine3.25/cli",
+      "alpine3.25/fpm",
+      "alpine3.25/zts",
       "alpine3.24/cli",
       "alpine3.24/fpm",
-      "alpine3.24/zts",
-      "alpine3.23/cli",
-      "alpine3.23/fpm",
-      "alpine3.23/zts"
+      "alpine3.24/zts"
     ]
   },
   "8.5-rc": {
@@ -125,12 +125,12 @@
       "bookworm/apache",
       "bookworm/fpm",
       "bookworm/zts",
+      "alpine3.25/cli",
+      "alpine3.25/fpm",
+      "alpine3.25/zts",
       "alpine3.24/cli",
       "alpine3.24/fpm",
-      "alpine3.24/zts",
-      "alpine3.23/cli",
-      "alpine3.23/fpm",
-      "alpine3.23/zts"
+      "alpine3.24/zts"
     ]
   },
   "8.6": {
@@ -147,12 +147,12 @@
       "bookworm/apache",
       "bookworm/fpm",
       "bookworm/nts",
+      "alpine3.25/cli",
+      "alpine3.25/fpm",
+      "alpine3.25/nts",
       "alpine3.24/cli",
       "alpine3.24/fpm",
-      "alpine3.24/nts",
-      "alpine3.23/cli",
-      "alpine3.23/fpm",
-      "alpine3.23/nts"
+      "alpine3.24/nts"
     ]
   },
   "8.6-rc": {
@@ -169,12 +169,12 @@
       "bookworm/apache",
       "bookworm/fpm",
       "bookworm/nts",
+      "alpine3.25/cli",
+      "alpine3.25/fpm",
+      "alpine3.25/nts",
       "alpine3.24/cli",
       "alpine3.24/fpm",
-      "alpine3.24/nts",
-      "alpine3.23/cli",
-      "alpine3.23/fpm",
-      "alpine3.23/nts"
+      "alpine3.24/nts"
     ]
   }
 }
