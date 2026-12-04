@@ -111,7 +111,28 @@
       "alpine3.23/zts"
     ]
   },
-  "8.5-rc": null,
+  "8.5-rc": {
+    "version": "8.5.14RC1",
+    "url": "https://downloads.php.net/~daniels/php-8.5.14RC1.tar.xz",
+    "ascUrl": "https://downloads.php.net/~daniels/php-8.5.14RC1.tar.xz.asc",
+    "sha256": "9f7fdff0b08114835b2567c8f0fdafc75632fe5fd6aa7175df22c282074545ef",
+    "variants": [
+      "trixie/cli",
+      "trixie/apache",
+      "trixie/fpm",
+      "trixie/zts",
+      "bookworm/cli",
+      "bookworm/apache",
+      "bookworm/fpm",
+      "bookworm/zts",
+      "alpine3.24/cli",
+      "alpine3.24/fpm",
+      "alpine3.24/zts",
+      "alpine3.23/cli",
+      "alpine3.23/fpm",
+      "alpine3.23/zts"
+    ]
+  },
   "8.6": {
     "version": "8.6.0",
     "url": "https://www.php.net/distributions/php-8.6.0.tar.xz",
