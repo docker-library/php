@@ -60,7 +60,7 @@ ENV PHPIZE_DEPS \
 		gcc \
 		libc-dev \
 		make \
-		{{ if is_alpine then "pkgconf" else "pkg-config" end }} \
+		pkgconf \
 		re2c
 
 # persistent / runtime deps
