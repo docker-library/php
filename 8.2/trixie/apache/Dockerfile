@@ -120,9 +120,9 @@ ENV PHP_LDFLAGS="-Wl,-O1 -pie"
 
 ENV GPG_KEYS 39B641343D8C104B2B146DC3F9C39DC0B9698544 E60913E4DF209907D8E30D96659A97C9CF2A795A 1198C0117593497A5EC5C199286AF1F9897469DC
 
-ENV PHP_VERSION 8.2.36
-ENV PHP_URL="https://www.php.net/distributions/php-8.2.36.tar.xz" PHP_ASC_URL="https://www.php.net/distributions/php-8.2.36.tar.xz.asc"
-ENV PHP_SHA256="df50a00d2b453096608bf2bd98a9fab9a3df8678a77b93011b65c3cfe9a018fa"
+ENV PHP_VERSION 8.2.37
+ENV PHP_URL="https://www.php.net/distributions/php-8.2.37.tar.xz" PHP_ASC_URL="https://www.php.net/distributions/php-8.2.37.tar.xz.asc"
+ENV PHP_SHA256="aa378de49f461ec66f17e9f6ed6df755452744680fad67275df60e70b40c4263"
 
 RUN set -eux; \
 	\

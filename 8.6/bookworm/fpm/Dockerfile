@@ -60,9 +60,9 @@ ENV PHP_LDFLAGS="-Wl,-O1 -pie"
 
 ENV GPG_KEYS D95C03BC702BE9515344AE3374E44BC9067701A5 016895DE9A475111D537A6E69134FF30BC5A99B5 5CFF17B64DC1C244F5D0EAC3E43535E2EB19010E
 
-ENV PHP_VERSION 8.6.0
-ENV PHP_URL="https://www.php.net/distributions/php-8.6.0.tar.xz" PHP_ASC_URL="https://www.php.net/distributions/php-8.6.0.tar.xz.asc"
-ENV PHP_SHA256="5f84beaa3d763aee1e4feed99bf54ec692c383b322e25626807b589238c3a087"
+ENV PHP_VERSION 8.6.1
+ENV PHP_URL="https://www.php.net/distributions/php-8.6.1.tar.xz" PHP_ASC_URL="https://www.php.net/distributions/php-8.6.1.tar.xz.asc"
+ENV PHP_SHA256="0f10e14e6ba8727db99623ec63f71db63f7057bb64553b6da5b6332673cb95dd"
 
 RUN set -eux; \
 	\
